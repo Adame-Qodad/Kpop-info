@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Découvrez BTS (방탄소년단), le groupe de K-pop qui a conquis le monde. Membres, histoire, discographie, BT21 et bien plus." />
+    <meta property="og:title" content="BTS — L'univers de Bangtan Sonyeondan" />
+    <meta property="og:description" content="Site fan consacré à BTS : membres, histoire, discographie, BT21 et K-pop." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+    <title>BTS — L'univers de Bangtan Sonyeondan</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // GitHub Pages SPA — restaure le chemin depuis le paramètre ?p= (404.html fallback)
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var path = params.get('p');
+        if (path) {
+          window.history.replaceState(null, '', path + (params.get('q') ? '?' + params.get('q').replace(/~and~/g, '&') : '') + window.location.hash);
+        }
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
